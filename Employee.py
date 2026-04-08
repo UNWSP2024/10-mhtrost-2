@@ -14,3 +14,6 @@ employee3 = Employee("Joy Rogers", 81774, "Manufacturing", "Engineer")
 print(employee1.name, employee1.id_number, employee1.department, employee1.job_title)
 print(employee2.name, employee2.id_number, employee2.department, employee2.job_title)
 print(employee3.name, employee3.id_number, employee3.department, employee3.job_title)
+
+if __name__ == "__main__":
+    pass
